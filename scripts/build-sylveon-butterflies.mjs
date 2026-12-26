@@ -4,7 +4,7 @@ const H = 48;
 const UNIT = 1000;
 const FLOWER_COUNT = 96;
 /** Nudge the whole meadow band downward in the divider */
-const FIELD_Y_SHIFT = 5;
+const FIELD_Y_SHIFT = 9;
 
 const C = {
   grass: "#5a9e6e",
@@ -173,11 +173,16 @@ function flowerField() {
   return flowers.join("");
 }
 
+/** Same grass, flipped so it hangs from the top edge; drawn behind the flowers. */
+function topGrass() {
+  return `<g transform='translate(0 ${H}) scale(1 -1)'>${grassBed()}</g>`;
+}
+
 function buildSvg() {
   return (
     `<svg xmlns='http://www.w3.org/2000/svg' width='${UNIT}' height='${H}' ` +
     `viewBox='0 0 ${UNIT} ${H}' preserveAspectRatio='none' overflow='visible' ` +
-    `shape-rendering='crispEdges'>${grassBed()}${flowerField()}</svg>`
+    `shape-rendering='crispEdges'>${grassBed()}${topGrass()}${flowerField()}</svg>`
   );
 }
 
