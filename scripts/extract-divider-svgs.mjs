@@ -1,9 +1,10 @@
 /**
  * Moves inline SVG data URIs out of eeveelution-dividers.css into src/dividers/css/*.svg,
  * so the browser only downloads the art for the palette that is active.
+ * Also starts every looping animation mid-cycle, so no piece waits and then jumps.
  *
  * The build-*.mjs divider scripts write inline SVGs, so run this after any of them.
- * Safe to re-run: rules that already point at a file are left alone.
+ * Safe to re-run: extracted rules and already-shifted animations are left alone.
  * Run: node scripts/extract-divider-svgs.mjs
  */
 import fs from "fs";
@@ -30,6 +31,21 @@ function nameForRule(offset) {
   return `${palette}-${ltr ? "ltr" : "rtl"}`;
 }
 
+/**
+ * SMIL shows an element's resting position until its `begin` time, then jumps to the first
+ * keyframe. Moving `begin` back by whole cycles (to zero or below) removes that wait and
+ * keeps the pieces staggered exactly as before.
+ */
+function startLoopsMidCycle(svg) {
+  return svg.replace(/<animate(?:Transform)?\s[^>]*>/g, (tag) => {
+    const begin = Number(tag.match(/\sbegin=["']([\d.]+)s["']/)?.[1]);
+    const dur = Number(tag.match(/\sdur=["']([\d.]+)s["']/)?.[1]);
+    if (!(begin > 0) || !(dur > 0) || !/repeatCount=["']indefinite["']/.test(tag)) return tag;
+    const shifted = begin - Math.ceil(begin / dur) * dur;
+    return tag.replace(/(\sbegin=["'])[\d.]+s/, `$1${shifted.toFixed(3)}s`);
+  });
+}
+
 const next = css.replace(/url\("data:image\/svg\+xml,([^"]*)"\)/g, (_match, encoded, offset) => {
   const svg = decodeURIComponent(encoded);
   const name = nameForRule(offset);
@@ -49,4 +65,11 @@ for (const [name, svg] of written) {
   console.log(`${name}.svg ${(svg.length / 1024).toFixed(0)} KB`);
 }
 fs.writeFileSync(cssPath, next);
+
+for (const file of fs.readdirSync(outDir).filter((name) => name.endsWith(".svg"))) {
+  const svgPath = path.join(outDir, file);
+  const svg = fs.readFileSync(svgPath, "utf8");
+  const shifted = startLoopsMidCycle(svg);
+  if (shifted !== svg) fs.writeFileSync(svgPath, shifted);
+}
 console.log(`CSS: ${(css.length / 1024).toFixed(0)} KB -> ${(next.length / 1024).toFixed(0)} KB`);

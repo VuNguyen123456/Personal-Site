@@ -74,6 +74,14 @@ html.dark body {
   }
 }
 
+/* The view transition already cross-fades the page; a second fade underneath makes colors lag the art. */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation-duration: var(--theme-transition-duration);

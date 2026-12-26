@@ -16,12 +16,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="137 0;1137 0"
-    dur="7.35s" begin="0.4s" repeatCount="indefinite" calcMode="linear"/>
+    dur="7.35s" begin="-6.950s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.4;0.36;0"
       keyTimes="0;0.1;0.82;1"
-      dur="7.35s" begin="0.4s" repeatCount="indefinite"
+      dur="7.35s" begin="-6.950s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="11" width="10" height="2" fill="#ffffff"/>
   </g>
@@ -29,12 +29,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="274 0;1274 0"
-    dur="8.20s" begin="0.8s" repeatCount="indefinite" calcMode="linear"/>
+    dur="8.20s" begin="-7.400s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.48;0.43;0"
       keyTimes="0;0.1;0.82;1"
-      dur="8.20s" begin="0.8s" repeatCount="indefinite"
+      dur="8.20s" begin="-7.400s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="18" width="12" height="2" fill="#ffffff"/>
   </g>
@@ -42,12 +42,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="411 0;1411 0"
-    dur="9.05s" begin="1.2000000000000002s" repeatCount="indefinite" calcMode="linear"/>
+    dur="9.05s" begin="-7.850s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.32;0.29;0"
       keyTimes="0;0.1;0.82;1"
-      dur="9.05s" begin="1.2000000000000002s" repeatCount="indefinite"
+      dur="9.05s" begin="-7.850s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="25" width="14" height="2" fill="#ffffff"/>
   </g>
@@ -55,12 +55,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="548 0;1548 0"
-    dur="9.90s" begin="1.6s" repeatCount="indefinite" calcMode="linear"/>
+    dur="9.90s" begin="-8.300s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.4;0.36;0"
       keyTimes="0;0.1;0.82;1"
-      dur="9.90s" begin="1.6s" repeatCount="indefinite"
+      dur="9.90s" begin="-8.300s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="32" width="8" height="2" fill="#ffffff"/>
   </g>
@@ -68,12 +68,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="685 0;1685 0"
-    dur="10.75s" begin="2s" repeatCount="indefinite" calcMode="linear"/>
+    dur="10.75s" begin="-8.750s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.48;0.43;0"
       keyTimes="0;0.1;0.82;1"
-      dur="10.75s" begin="2s" repeatCount="indefinite"
+      dur="10.75s" begin="-8.750s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="39" width="10" height="2" fill="#ffffff"/>
   </g>
@@ -81,12 +81,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="822 0;1822 0"
-    dur="11.60s" begin="2.4000000000000004s" repeatCount="indefinite" calcMode="linear"/>
+    dur="11.60s" begin="-9.200s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.32;0.29;0"
       keyTimes="0;0.1;0.82;1"
-      dur="11.60s" begin="2.4000000000000004s" repeatCount="indefinite"
+      dur="11.60s" begin="-9.200s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="8" width="12" height="2" fill="#ffffff"/>
   </g>
@@ -94,12 +94,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="959 0;1959 0"
-    dur="6.50s" begin="2.8000000000000003s" repeatCount="indefinite" calcMode="linear"/>
+    dur="6.50s" begin="-3.700s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.4;0.36;0"
       keyTimes="0;0.1;0.82;1"
-      dur="6.50s" begin="2.8000000000000003s" repeatCount="indefinite"
+      dur="6.50s" begin="-3.700s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="15" width="14" height="2" fill="#ffffff"/>
   </g>
@@ -107,12 +107,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="136 0;1136 0"
-    dur="7.35s" begin="3.2s" repeatCount="indefinite" calcMode="linear"/>
+    dur="7.35s" begin="-4.150s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.48;0.43;0"
       keyTimes="0;0.1;0.82;1"
-      dur="7.35s" begin="3.2s" repeatCount="indefinite"
+      dur="7.35s" begin="-4.150s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="22" width="8" height="2" fill="#ffffff"/>
   </g>
@@ -120,12 +120,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="273 0;1273 0"
-    dur="8.20s" begin="3.6s" repeatCount="indefinite" calcMode="linear"/>
+    dur="8.20s" begin="-4.600s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.32;0.29;0"
       keyTimes="0;0.1;0.82;1"
-      dur="8.20s" begin="3.6s" repeatCount="indefinite"
+      dur="8.20s" begin="-4.600s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="29" width="10" height="2" fill="#ffffff"/>
   </g>
@@ -133,12 +133,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="410 0;1410 0"
-    dur="9.05s" begin="4s" repeatCount="indefinite" calcMode="linear"/>
+    dur="9.05s" begin="-5.050s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.4;0.36;0"
       keyTimes="0;0.1;0.82;1"
-      dur="9.05s" begin="4s" repeatCount="indefinite"
+      dur="9.05s" begin="-5.050s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="36" width="12" height="2" fill="#ffffff"/>
   </g>
@@ -146,12 +146,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="547 0;1547 0"
-    dur="9.90s" begin="4.4s" repeatCount="indefinite" calcMode="linear"/>
+    dur="9.90s" begin="-5.500s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.48;0.43;0"
       keyTimes="0;0.1;0.82;1"
-      dur="9.90s" begin="4.4s" repeatCount="indefinite"
+      dur="9.90s" begin="-5.500s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="5" width="14" height="2" fill="#ffffff"/>
   </g>
@@ -159,12 +159,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="684 0;1684 0"
-    dur="10.75s" begin="4.800000000000001s" repeatCount="indefinite" calcMode="linear"/>
+    dur="10.75s" begin="-5.950s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.32;0.29;0"
       keyTimes="0;0.1;0.82;1"
-      dur="10.75s" begin="4.800000000000001s" repeatCount="indefinite"
+      dur="10.75s" begin="-5.950s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="12" width="8" height="2" fill="#ffffff"/>
   </g>
@@ -172,12 +172,12 @@
 <g>
   <animateTransform attributeName="transform" type="translate"
     values="821 0;1821 0"
-    dur="11.60s" begin="5.2s" repeatCount="indefinite" calcMode="linear"/>
+    dur="11.60s" begin="-6.400s" repeatCount="indefinite" calcMode="linear"/>
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0.4;0.36;0"
       keyTimes="0;0.1;0.82;1"
-      dur="11.60s" begin="5.2s" repeatCount="indefinite"
+      dur="11.60s" begin="-6.400s" repeatCount="indefinite"
       calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
     <rect x="0" y="19" width="10" height="2" fill="#ffffff"/>
   </g>

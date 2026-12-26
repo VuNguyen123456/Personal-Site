@@ -10,6 +10,7 @@ import {
 } from "react";
 import { isEeveelutionPaletteId, type EeveelutionPaletteId } from "./eeveePalette";
 import { loadSiteAudioMuted, setSiteAudioMuted } from "./siteAudioMute";
+import { preloadDividerArt } from "./preloadDividerArt";
 import { withThemeTransition } from "./themeTransition";
 import { FloatingPokeball } from "./FloatingPokeball";
 import { GlobalClickSounds } from "./useGlobalClickSounds";
@@ -56,6 +57,8 @@ function useDarkModeState(): ThemeContextValue {
   const eeveelutionsUnlocked = themeToggleClickCount >= 2;
 
   const toggleDarkMode = useCallback(() => {
+    // Palettes unlock on the second toggle, so the first one is the cue to load their art.
+    preloadDividerArt();
     withThemeTransition(() => {
       setActiveEeveelutionPalette(null);
       setDarkMode((prev) => !prev);
