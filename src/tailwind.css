@@ -1,0 +1,4 @@
+/* Imported last in main.tsx: styles.css and the divider styles are written to sit before Tailwind. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

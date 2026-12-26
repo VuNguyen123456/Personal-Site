@@ -4,6 +4,7 @@ import App from "./App";
 import { loadSiteAudioMuted } from "./siteAudioMute";
 import "./styles.css";
 import "./eeveelution-dividers.css";
+import "./tailwind.css";
 
 loadSiteAudioMuted();
 
