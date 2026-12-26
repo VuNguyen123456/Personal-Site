@@ -12,3 +12,7 @@ dist
 .venv
 .cursor
 *.tsbuildinfo
+.claude/
+
+# Windows / OneDrive folder metadata
+desktop.ini

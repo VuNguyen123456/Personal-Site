@@ -3796,7 +3796,7 @@ We wanted something that follows the user, not the website. Instead of begging e
               <div className={`border-t border-solid sm:border-t-0 ${borderLine}`}>
                 <div className="px-3 py-5 lg:px-4">
                 <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                  Computer Science student at George Mason University building innovative solutions.
+                  Computer Science graduate of George Mason University building innovative solutions.
                 </p>
                 </div>
               </div>
